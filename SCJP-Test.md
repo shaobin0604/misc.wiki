@@ -624,3 +624,47 @@ What is the valid returnType for methodA in line 2?
 * F. double 
 
 Answer: F 
+
+## Question No: 2
+
+Give the following method: 
+
+    1 public void method() { 
+    2     String a,b; 
+    3     a = new String("hello world"); 
+    4     b = new String("game over"); 
+    5     System.out.println(a + b + "ok"); 
+    6     a = null; 
+    7     a = b; 
+    8     System.out.println(a); 
+    9 } 
+
+In the absence of compiler optimization, which is the earliest point the object a refered is definitely elibile to be garbage collection. 
+
+* A. before line 3 
+* B. before line 5 
+* C. before line 6 
+* D. before line 7 
+* E. Before line 9 
+
+Answer: D
+
+## Question No: 6
+
+Give the code fragment: 
+
+    1 switch(x) { 
+    2 case 1: System.out.println("Test 1");break; 
+    3 case 2: 
+    4 case 3: System.out.println("Test 2");break; 
+    5 default:System.out.println("end"); 
+    6 } 
+
+which value of x would cause "Test 2" to the output: 
+
+A. 1 
+B. 2 
+C. 3 
+D. default 
+
+Answer: B, C
