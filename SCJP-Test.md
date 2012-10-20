@@ -662,9 +662,9 @@ Give the code fragment:
 
 which value of x would cause "Test 2" to the output: 
 
-A. 1 
-B. 2 
-C. 3 
-D. default 
+* A. 1 
+* B. 2 
+* C. 3 
+* D. default 
 
 Answer: B, C
