@@ -519,3 +519,108 @@ What is the result?
 * D. Compilation will succeed and the program will print "2" 
 
 Answer: A
+
+## Question No 27 
+Given: 
+
+    1. class Super { 
+    2.     public float getNum() {return 3.0f;} 
+    3. } 
+    4. 
+    5. public class Sub extends Super { 
+    6. 
+    7. }
+
+Which method, placed at line 6, will cause a compiler error? 
+
+* A. public float getNum() {return 4.0f; } 
+* B. public void getNum() { } 
+* C. public void getNum(double d) { } 
+* D. public double getNum(float d) {retrun 4.0f; } 
+
+Answer: B 
+
+## Question No 28 
+
+Which declaration prevents creating a subclass of an outer class? 
+
+* A. Static class FooBar{} 
+* B. Private class FooBar{} 
+* C. Abstract public class FooBar{} 
+* D. Final public class FooBar{} 
+* E. Final abstract class FooBar{} 
+
+Answer: D 
+
+## Question No 29 
+
+Given:
+
+    1. byte[] array1, array2[]; 
+    2. byte array3[][]; 
+    3. byte[][] array4; 
+
+If each array has been initialized, which statement will cause a compiler error? 
+
+* A. array2 = array1; 
+* B. array2 = array3; 
+* C. array2 = array4; 
+* D. Both A and B 
+* E. Both A and C 
+* F. Both B and C 
+* G. None of the above answer
+
+Answer: G
+
+## Question No 30 
+
+Exhibit: 
+
+    1. class Super {  
+    2.     public int i = 0; 
+    3. 
+    4.     public Super(String text) { 
+    5.         i = 1;
+    6.     }
+    7. }
+    8. 
+    9. public class Sub extends Super { 
+    10.    public Sub(String text) ( 
+    11.        i = 2; 
+    12.    }
+    13. 
+    14.    public static void main(String args[]) { 
+    15.        Sub sub = new Sub("Hello"); 
+    16.        System.out.printIn(sub.i); 
+    17.    }
+    18.}
+    
+What is the result? 
+
+* A. Compilation will fail. 
+* B. Compilation will succeed and the program will print "0" 
+* C. Compilation will succeed and the program will print "1" 
+* D. Compilation will succeed and the program will print "2" 
+
+Answer: A 
+
+## Question No 31 
+
+Given: 
+
+    1. public class ReturnIt { 
+    2.     returnType methodA(byte x, double y) { 
+    3.         return (short) x/y * 2; 
+    4.     } 
+    5. }
+
+What is the valid returnType for methodA in line 2? 
+
+* A. int 
+* B. byte 
+* C. long 
+* D. short 
+* E. float 
+* F. double 
+
+Answer: F 
