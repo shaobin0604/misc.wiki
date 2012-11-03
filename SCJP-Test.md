@@ -285,7 +285,7 @@ Which statement at line 7 constructs an instance of the inner class?
 
 Answer: D 
 
-## Question No 15 
+## Question No 14 
 
 Exhibit: 
 
@@ -314,7 +314,7 @@ What is the result?
 
 Answer: A 
 
-## Question No 16 
+## Question No 15 
 
 Given: 
 
@@ -337,7 +337,7 @@ E. No statement is needed.
 
 Answer: A 
 
-## Question No 17 
+## Question No 16 
 
 Which two statements are reserved words in Java? (Choose Two) 
 
@@ -348,7 +348,7 @@ Which two statements are reserved words in Java? (Choose Two)
 
 Answer: B, C 
 
-## Question No 18 
+## Question No 17 
 
 Which three are valid declarations of a float? 
 
@@ -361,7 +361,7 @@ Which three are valid declarations of a float?
 
 Answer: D
 
-## Question No 19
+## Question No 18
 
 Given: 
 
@@ -380,7 +380,7 @@ What is the result?
 
 Answer: D 
 
-## Question No 20 
+## Question No 19 
 
 Given: 
 
@@ -408,7 +408,7 @@ What is the result?
 
 Answer: G
 
-## Question No 21 
+## Question No 20 
 
 Given: 
 
@@ -427,7 +427,7 @@ What is the result?
 
 Answer: B 
 
-## Question No 22 
+## Question No 21 
 
 Given: 
 
@@ -448,7 +448,7 @@ What is the result?
 
 Answer: C 
 
-## Question No 23 
+## Question No 22 
 
 Which will declare a method that forces a subclass to implement it? 
 
@@ -460,7 +460,7 @@ Which will declare a method that forces a subclass to implement it?
 
 Answer: D 
 
-## Question No 24 
+## Question No 23 
 
 You want subclasses in any package to have access to members of a superclass. Which is the most restrictive access modifier that will accomplish this objective? 
 
@@ -472,7 +472,7 @@ You want subclasses in any package to have access to members of a superclass. Wh
 
 Answer: C 
 
-## Question No 25 
+## Question No 24 
 
 Given: 
 
@@ -493,7 +493,7 @@ What is the result?
 
 Answer: C 
 
-## Question No 26 
+## Question No 25 
 
 Exhibit: 
 
@@ -520,7 +520,7 @@ What is the result?
 
 Answer: A
 
-## Question No 27 
+## Question No 26 
 Given: 
 
     1. class Super { 
@@ -540,7 +540,7 @@ Which method, placed at line 6, will cause a compiler error?
 
 Answer: B 
 
-## Question No 28 
+## Question No 27 
 
 Which declaration prevents creating a subclass of an outer class? 
 
@@ -552,7 +552,7 @@ Which declaration prevents creating a subclass of an outer class?
 
 Answer: D 
 
-## Question No 29 
+## Question No 28 
 
 Given:
 
@@ -572,7 +572,7 @@ If each array has been initialized, which statement will cause a compiler error?
 
 Answer: G
 
-## Question No 30 
+## Question No 29 
 
 Exhibit: 
 
@@ -604,7 +604,7 @@ What is the result?
 
 Answer: A 
 
-## Question No 31 
+## Question No 30 
 
 Given: 
 
@@ -625,7 +625,7 @@ What is the valid returnType for methodA in line 2?
 
 Answer: F 
 
-## Question No: 2
+## Question No: 31
 
 Give the following method: 
 
@@ -649,18 +649,18 @@ In the absence of compiler optimization, which is the earliest point the object 
 
 Answer: D
 
-## Question No: 6
+## Question No: 32
 
 Give the code fragment: 
 
     1 switch(x) { 
-    2 case 1: System.out.println("Test 1");break; 
-    3 case 2: 
-    4 case 3: System.out.println("Test 2");break; 
-    5 default:System.out.println("end"); 
+    2     case 1: System.out.println("Test 1");break; 
+    3     case 2: 
+    4     case 3: System.out.println("Test 2");break; 
+    5     default:System.out.println("end"); 
     6 } 
 
-which value of x would cause "Test 2" to the output: 
+which value of x would clause "Test 2" to the output: 
 
 * A. 1 
 * B. 2 
