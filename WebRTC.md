@@ -4,4 +4,4 @@
 
 ## Library
 
-* [sipML5 - The world's first javascript SIP Stack](http://sipml5.org/)
+* [sipML5 - The world's first HTML5 SIP client](http://sipml5.org/)
