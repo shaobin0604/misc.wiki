@@ -10,8 +10,8 @@
 
 ### Discuss
 
-* [Android List View Drag and Drop sort](http://stackoverflow.com/questions/2909311/android-list-view-drag-and-drop-sort)
-* [reordering of listview items by drag and drop using android](http://stackoverflow.com/questions/3141144/reordering-of-listview-items-by-drag-and-drop-using-android)
+* [Android List View Drag and Drop sort(StackOverflow)](http://stackoverflow.com/questions/2909311/android-list-view-drag-and-drop-sort)
+* [reordering of listview items by drag and drop using android(StackOverflow)](http://stackoverflow.com/questions/3141144/reordering-of-listview-items-by-drag-and-drop-using-android)
 * [Experience - Android Drag and Drop List](http://ericharlow.blogspot.com/2010/10/experience-android-drag-and-drop-list.html)
 * [Drag And Drop to copy items between ListView](http://android-er.blogspot.com/2012/04/drag-and-drop-to-copy-items-between.html)
 * [Drag and Drop List View](http://dharmendra4android.blogspot.com/2012/03/drag-and-drop-listview.html)
