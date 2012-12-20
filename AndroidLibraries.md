@@ -20,8 +20,15 @@
 ## ListView Section Header
 * [StickyListHeaders - easy to integrate section headers in your ListView](https://github.com/emilsjolander/StickyListHeaders)
 
+## Swipe to dismiss 
+* [**BETA** Android 4.0-style "Swipe to Dismiss" sample code](https://gist.github.com/2980593)
+
 ## SlideMenu
 * [SlidingMenu](https://github.com/jfeinstein10/SlidingMenu)
 
 ## Expandable Layout
 * [Jalousie - providing layouts which can be expanded or collapsed](https://github.com/AndreasZeiser/Jalousie)
+
+## Theme
+* [Android: Porting Holo Theme to Android 1.6+](https://github.com/ChristopheVersieux/HoloEverywhere)
+* [Introduction to android theme customization](http://janrain.com/blog/introduction-to-android-theme-customization/)
