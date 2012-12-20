@@ -1,6 +1,6 @@
-# ListView drag and drop
+## ListView drag and drop
 
-## Libraries
+### Libraries
 
 * [drag-sort-listview - Android ListView with drag and drop reordering](https://github.com/bauerca/drag-sort-listview)
 * [DragNDropList - An easy to use Drag & Drop List for Android. Direct replacement of the android ListView. ](https://github.com/terlici/DragNDropList)
@@ -8,7 +8,7 @@
 * [android-drag-and-drop-listview](https://code.google.com/p/android-drag-and-drop-listview/)
 
 
-## Discuss
+### Discuss
 
 * [Android List View Drag and Drop sort](http://stackoverflow.com/questions/2909311/android-list-view-drag-and-drop-sort)
 * [reordering of listview items by drag and drop using android](http://stackoverflow.com/questions/3141144/reordering-of-listview-items-by-drag-and-drop-using-android)
