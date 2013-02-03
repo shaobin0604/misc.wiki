@@ -23,6 +23,10 @@
 ## ListView Section Header ##
 * [StickyListHeaders - easy to integrate section headers in your ListView](https://github.com/emilsjolander/StickyListHeaders)
 
+## Card List ##
+* [CardsUI View Library](http://nadavfima.com/cardsui-view-library/)
+* [How to Make an Android Card List](http://www.ryanharter.com/2013/01/how-to-make-an-android-card-list/)
+
 ## Swipe to dismiss ##
 * [**BETA** Android 4.0-style "Swipe to Dismiss" sample code](https://gist.github.com/2980593)
 
