@@ -53,6 +53,7 @@
 
 * [Android Universal Image Loader](https://github.com/nostra13/Android-Universal-Image-Loader)
 * [ScreenShoter - Simple project to take a Specific View and save it as a PNG on the sdcard.](https://github.com/p47/ScreenShoter)
+* [Circle Image](http://nadavfima.com/circle-image/)
 
 ## Theme ##
 * [Android: Porting Holo Theme to Android 1.6+](https://github.com/ChristopheVersieux/HoloEverywhere)
