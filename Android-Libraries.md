@@ -1,3 +1,16 @@
+## References ##
+
+* [AndroidViews](http://www.androidviews.net/)
+* [Android Interaction Design Patterns](http://www.androidpatterns.com/)
+* [Android UI Patterns APK](https://play.google.com/store/apps/details?id=com.groidify.uipatterns)
+* [Android UI Patterns](http://www.androiduipatterns.com/)
+* [ANDROID USER INTERFACE | USER EXPERIENCE](http://androiduiux.com/)
+* [Android UX ](http://androidux.com/)
+* [Inspired UI - mobile ui patterns](http://inspired-ui.com/)
+* [Mobile Patterns](http://www.mobile-patterns.com/)
+* [Mobile UI Design Patterns: 10+ Sites for Inspiration](http://sixrevisions.com/user-interface/mobile-ui-design-patterns-inspiration/)
+* [Modern Android UI Patterns](http://java.dzone.com/articles/modern-android-ui-patterns)
+
 ## Project Wizard ##
 * [AndroidKickstartR - Start your next Android app in 10 seconds.](http://androidkickstartr.com/)
 
