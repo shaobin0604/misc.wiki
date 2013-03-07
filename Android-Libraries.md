@@ -43,6 +43,10 @@
 ## Swipe to dismiss ##
 * [**BETA** Android 4.0-style "Swipe to Dismiss" sample code](https://gist.github.com/2980593)
 
+## GridView
+
+* [StaggeredGridView](https://github.com/maurycyw/StaggeredGridView)
+
 ## SlideMenu ##
 * [SlidingMenu](https://github.com/jfeinstein10/SlidingMenu)
 
