@@ -62,3 +62,6 @@
 ## Theme ##
 * [Android: Porting Holo Theme to Android 1.6+](https://github.com/ChristopheVersieux/HoloEverywhere)
 * [Introduction to android theme customization](http://janrain.com/blog/introduction-to-android-theme-customization/)
+
+## Apps ##
+* [NoNonsense Notepad](https://github.com/spacecowboy/NotePad)
