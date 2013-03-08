@@ -46,6 +46,7 @@
 ## GridView
 
 * [StaggeredGridView](https://github.com/maurycyw/StaggeredGridView)
+* [QuiltViewLibrary](https://github.com/jacobmoncur/QuiltViewLibrary)
 
 ## SlideMenu ##
 * [SlidingMenu](https://github.com/jfeinstein10/SlidingMenu)
@@ -63,5 +64,10 @@
 * [Android: Porting Holo Theme to Android 1.6+](https://github.com/ChristopheVersieux/HoloEverywhere)
 * [Introduction to android theme customization](http://janrain.com/blog/introduction-to-android-theme-customization/)
 
+## Data process ##
+
+* [Android Json array adapter](https://github.com/jgilfelt/android-jsonarrayadapter)
+
 ## Apps ##
 * [NoNonsense Notepad](https://github.com/spacecowboy/NotePad)
+* [TweetLanes - a Twitter client](https://github.com/chrislacy/TweetLanes)
