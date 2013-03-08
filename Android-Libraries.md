@@ -68,6 +68,10 @@
 
 * [Android Json array adapter](https://github.com/jgilfelt/android-jsonarrayadapter)
 
+## Donation ##
+
+* [Android Donation Lib](https://github.com/dschuermann/android-donations-lib)
+
 ## Apps ##
 * [NoNonsense Notepad](https://github.com/spacecowboy/NotePad)
 * [TweetLanes - a Twitter client](https://github.com/chrislacy/TweetLanes)
