@@ -13,6 +13,7 @@
 
 ## Project Wizard ##
 * [AndroidKickstartR - Start your next Android app in 10 seconds.](http://androidkickstartr.com/)
+* [Android Bootstrap](https://github.com/donnfelker/android-bootstrap)
 
 ## ROOT Tools ##
 * [RootTools](https://code.google.com/p/roottools/)
@@ -40,6 +41,17 @@
 * [CardsUI View Library](http://nadavfima.com/cardsui-view-library/)
 * [How to Make an Android Card List](http://www.ryanharter.com/2013/01/how-to-make-an-android-card-list/)
 
+## View Pager
+
+* [Jazzy ViewPager](https://github.com/jfeinstein10/JazzyViewPager)
+
+## Chart ##
+* [ChartView](https://github.com/nadavfima/ChartView)
+
+## GlowPad
+
+* [GlowPad Android's Lock Ring](https://github.com/nadavfima/GlowPadView)
+
 ## Swipe to dismiss ##
 * [**BETA** Android 4.0-style "Swipe to Dismiss" sample code](https://gist.github.com/2980593)
 
@@ -50,6 +62,7 @@
 
 ## SlideMenu ##
 * [SlidingMenu](https://github.com/jfeinstein10/SlidingMenu)
+* [Menu Drawer](https://github.com/SimonVT/android-menudrawer)
 
 ## Expandable Layout ##
 * [Jalousie - providing layouts which can be expanded or collapsed](https://github.com/AndreasZeiser/Jalousie)
@@ -67,6 +80,15 @@
 ## Data process ##
 
 * [Android Json array adapter](https://github.com/jgilfelt/android-jsonarrayadapter)
+
+## Network ##
+
+* [HttpRequest - Java HTTP Request Library](https://github.com/kevinsawicki/http-request)
+
+## Async Task ##
+
+* [RoboSpice is a modular android library that makes writing asynchronous long running tasks easy](https://github.com/octo-online/robospice)
+
 
 ## Donation ##
 
