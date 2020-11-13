@@ -47,6 +47,7 @@
 
 ## Chart ##
 * [ChartView](https://github.com/nadavfima/ChartView)
+* [ChartView](https://github.com/PhilJay/MPAndroidChart)
 
 ## GlowPad
 
